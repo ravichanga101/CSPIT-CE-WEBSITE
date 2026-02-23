@@ -1,0 +1,15 @@
+NOTE
+
+testimonial-1.jpg is used in phd_ce/page.tsx. testimonial-23_1/2/3/4.jpg are used in Testimonials.tsx and phd_ce. testimonial-5.jpg and testimonial-6.jpg are used in Testimonials.tsx.
+
+public/img/portfolio/ (only 1-8 referenced in data/config.ts)
+
+public/img/life/ (only 1-8.JPG used via template literal
+
+public/img/logo/ (only nptel.png referenced in StudentChapters.tsx)
+
+public/img/certifications/ (only 4 used: redhat, microsoft, cisco, code_unnati
+
+Used files (kept): CE_Brochure.pdf (config.ts + phd_ce), CE_Flyer_2023.pdf (mtech_ce), MTech_CE_Full_Booklet_2024-25_CBCS.pdf (mtech_ce), M.Tech_PO.pdf (mtech_ce), Teaching_Scheme_PhD.pdf (phd_ce).
+
+Used files (kept): CE_Brochure.pdf (config.ts + phd_ce), CE_Flyer_2023.pdf (mtech_ce), MTech_CE_Full_Booklet_2024-25_CBCS.pdf (mtech_ce), M.Tech_PO.pdf (mtech_ce), Teaching_Scheme_PhD.pdf (phd_ce).
